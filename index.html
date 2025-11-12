@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+		<script type="text/javascript" src="app.js"></script>
+		<link rel="stylesheet" href="app.css" type="text/css" />
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberSafe Quest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🧠 CyberSafe Quest</h1>
+    <p>Learn to protect yourself online through fun missions and challenges!</p>
+  </header>
+
+  <main id="app">
+    <!-- Login Screen -->
+    <section id="login-screen">
+      <h2>Welcome to CyberSafe Quest!</h2>
+      <input id="username" type="text" placeholder="Enter your name..." />
+      <button onclick="startGame()">Start Mission 🚀</button>
+    </section>
+
+    <!-- Lesson Section -->
+    <section id="lesson-section" class="hidden">
+      <div class="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+      <h2 id="lesson-title"></h2>
+      <p id="lesson-text"></p>
+      <button onclick="nextLesson()">Next ➡️</button>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz-section" class="hidden">
+      <h2>Cyber Challenge</h2>
+      <p id="question"></p>
+      <div id="answers"></div>
+      <p id="feedback"></p>
+      <button id="next-btn" onclick="nextQuestion()" class="hidden">Next Question ➡️</button>
+    </section>
+
+    <!-- Mini Game Section -->
+    <section id="game-section" class="hidden">
+      <h2>Mini Game: Spot the Phish 🕵️‍♀️</h2>
+      <p>Click the suspicious messages!</p>
+      <div id="message-list"></div>
+      <button onclick="endGame()">Finish Game 🏁</button>
+    </section>
+
+    <!-- Result Screen -->
+    <section id="result-section" class="hidden">
+      <h2>🎉 Mission Complete!</h2>
+      <p id="result-summary"></p>
+      <button onclick="restartApp()">Play Again 🔁</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for the Congressional App Challenge © 2025 | CyberSafe Quest</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

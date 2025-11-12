@@ -1,0 +1,86 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f3f9ff;
+  margin: 0;
+  text-align: center;
+  color: #333;
+}
+
+header {
+  background: #0f4c81;
+  color: white;
+  padding: 1.5em;
+}
+
+h1 {
+  margin: 0;
+}
+
+main {
+  padding: 2em;
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #0f4c81;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #09345a;
+}
+
+.progress-container {
+  background-color: #e0e0e0;
+  width: 80%;
+  height: 20px;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  background-color: #4caf50;
+  height: 100%;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+#message-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+}
+
+.message {
+  width: 220px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.message.phish {
+  border-color: #ff5252;
+}
+
+.message.safe {
+  border-color: #4caf50;
+}
